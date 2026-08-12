@@ -105,7 +105,7 @@ img {
 .brand-he {
   font-family: var(--font-he), serif;
   font-size: 1.05rem;
-  color: var(--neir);
+  color: var(--paper);
 }
 
 .brand-en {
@@ -579,7 +579,7 @@ img {
 
 .site-footer h3 {
   font-family: var(--font-he), serif;
-  color: var(--neir);
+  color: var(--paper);
   margin: 0 0 0.4rem;
   font-size: 1.3rem;
 }
