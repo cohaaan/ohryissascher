@@ -17,16 +17,11 @@ export default function Header() {
   return (
     <header className="site-header">
       <Link href="/" className="brand">
-        <span className="neiros" aria-hidden="true">
-          <span className="candle">
-            <span className="flame" />
-            <span className="wick" />
-          </span>
-          <span className="candle">
-            <span className="flame" />
-            <span className="wick" />
-          </span>
-        </span>
+        <img
+          className="brand-logo"
+          src="/logo.png"
+          alt="מכון אור יששכר"
+        />
         <span className="brand-text">
           <span className="brand-he">מכון אור יששכר</span>
           <span className="brand-en">Ohr Yissachar</span>

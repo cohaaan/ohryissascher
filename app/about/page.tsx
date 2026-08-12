@@ -21,8 +21,9 @@ export default function AboutPage() {
         <div className="prose">
           <p>
             On 24 Adar Beis 5782, Klal Yisrael lost a crown jewel whose ohr
-            haTorah had already filled a short lifetime. He was thirty-six. His
-            Rosh Yeshiva, Rav Elya Ber Wachtfogel, described him as a yachid
+            haTorah had already filled a short lifetime. In the world he is
+            known for, he lived thirty-six years and put out thirty-six seforim.
+            His Rosh Yeshiva, Rav Elya Ber Wachtfogel, described him as a yachid
             b’mino — one of the yechidei segulah of the generation — clearly
             mekushar to the maayan of Torah, which is how so much was given over
             in so little time.

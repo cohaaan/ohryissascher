@@ -1,10 +1,11 @@
 import Link from "next/link";
-import { SEFORIM } from "@/lib/seforim";
+import { LIFETIME_SEFORIM, LIFETIME_YEARS } from "@/lib/seforim";
 
 export default function HomePage() {
   return (
     <main>
       <section className="shaar">
+        <img className="shaar-logo" src="/logo.png" alt="מכון אור יששכר" />
         <p className="kicker">Machon Ohr Yissachar</p>
         <div className="portrait-oval">
           <img
@@ -18,18 +19,18 @@ export default function HomePage() {
         <p className="name-en">Rav Yissochor Weissberg zt”l</p>
         <hr className="rule" />
         <p className="epitaph">
-          A Lakewood yungerman whose Torah still sits on the table. Niftar on
-          24 Adar Beis 5782, at thirty-six. Twenty-four seforim and kuntresim
-          are gathered here to be learned.
+          In the world he is known for: {LIFETIME_YEARS} years, and{" "}
+          {LIFETIME_SEFORIM} seforim. Niftar 24 Adar Beis 5782. His Torah still
+          sits on the table.
         </p>
         <div className="stats">
           <div className="stat">
-            <b>36</b>
+            <b>{LIFETIME_YEARS}</b>
             <span>Years in this world</span>
           </div>
           <div className="stat">
-            <b>{SEFORIM.length}</b>
-            <span>Seforim in this library</span>
+            <b>{LIFETIME_SEFORIM}</b>
+            <span>Seforim he put out</span>
           </div>
           <div className="stat">
             <b>5782</b>
@@ -99,7 +100,7 @@ export default function HomePage() {
             </p>
             <div className="btn-row">
               <Link className="btn btn-gold" href="/seforim">
-                Browse all {SEFORIM.length} titles
+                Browse the seforim
               </Link>
             </div>
           </div>

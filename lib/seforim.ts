@@ -324,12 +324,14 @@ export function getSefer(slug: string) {
   return SEFORIM.find((s) => s.slug === slug);
 }
 
+export const LIFETIME_YEARS = 36;
+export const LIFETIME_SEFORIM = 36;
+
 export const MACHON = {
   nameHe: "מכון אור יששכר",
   nameEn: "Machon Ohr Yissachar",
   email: "MachonOhrYissacher@gmail.com",
-  phones: ["055.331.1018", "347.559.0715", "732.773.6025"],
-  jerusalem: "43 Maagalei HaRim Levin, Jerusalem",
-  lakewood: "40 Sanz Town Rd, Lakewood NJ 08701",
-  family: "Weisberg family — 9 Cambridge Drive, Jackson NJ 08527 · 732.534.2567",
+  phones: ["848.287.7229", "347.559.0715"],
+  street: "632 Birmingham Ave.",
+  city: "Toms River NJ 08757",
 };

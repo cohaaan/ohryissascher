@@ -12,10 +12,11 @@ export default function SeforimPage() {
       <p className="kicker" style={{ textAlign: "left" }}>
         The library
       </p>
-      <h2>Twenty-four seforim and kuntresim</h2>
+      <h2>Seforim and kuntresim</h2>
       <p className="lede">
-        Each title is the name on the shaar of the sefer itself. Open a volume
-        to read the PDF, or download it. Printed seforim: Machon Ohr Yissachar.
+        In thirty-six years he put out thirty-six seforim. These volumes are
+        here to learn — each title as it stands on the shaar. Printed seforim:
+        Machon Ohr Yissachar.
       </p>
       <SeforimGrid />
       <p className="caption" style={{ marginTop: "2rem" }}>
